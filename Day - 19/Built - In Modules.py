@@ -1,11 +1,11 @@
 """ Math Module"""
-# import math
-# print(math.sqrt(25))
-# print(math.factorial(5))
-# print(math.pi)
-# print(math.floor(4.8))
-# print(math.ceil(3.4))
-# print(math.sin(90))
+import math
+print(math.sqrt(25))
+print(math.factorial(5))
+print(math.pi)
+print(math.floor(4.8))
+print(math.ceil(3.4))
+print(math.sin(90))
 
 """ Random module"""
 # import random
@@ -86,28 +86,28 @@
 # b=['A','B','C']
 # print(list(product(numbers,3)))
 
-""" Datetime"""
-from datetime import datetime
-now = datetime.now()
-print(now)
-print()
-print(now.year)
-print(now.month)
-print(now.day)
-print()
-print(now.hour)
-print(now.minute)
-print(now.second)
+# """ Datetime"""
+# from datetime import datetime
+# now = datetime.now()
+# print(now)
+# print()
+# print(now.year)
+# print(now.month)
+# print(now.day)
+# print()
+# print(now.hour)
+# print(now.minute)
+# print(now.second)
 
-from datetime import datetime
-today = date.today()
-print(today)
-now = datetime.now()
-print(now.strftime("%H:%M:%S"))
-print(now.strftime("%:%:%"))
-print(now.strftime("%H:%M:%S"))
+# from datetime import datetime
+# today = date.today()
+# print(today)
+# now = datetime.now()
+# print(now.strftime("%H:%M:%S"))
+# print(now.strftime("%:%:%"))
+# print(now.strftime("%H:%M:%S"))
 
-from datetime import date, timedelta
-t =date.today()
-f= t+timedelta(days=45)
-print(f)
+# from datetime import date, timedelta
+# t =date.today()
+# f= t+timedelta(days=45)
+# print(f)
