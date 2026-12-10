@@ -1,12 +1,12 @@
-########### Exception Handling #########
+# ########### Exception Handling #########
 
-a=10
-b='h'
-print(a/b) # Zero Division Error
-print(a/b) #Type Error
+# a=10
+# b='h'
+# print(a/b) # Zero Division Error
+# print(a/b) #Type Error
 
-d={'c':6}
-print(d['g']) # Key Error
+# d={'c':6}
+# print(d['g']) # Key Error
 
 a=int(input())  #10
 b=int(input())  #3
