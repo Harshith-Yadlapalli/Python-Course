@@ -1,3 +1,36 @@
+What is programming? To communicate with machines in diff languages.
+
+Who proposed Python? in 1989, Guido Van Rosum. but in 1991, first version (Python 0.9.0) was found.
+
+What is python? Python is an high-level, interpreted and 
+Object oriented programming language.
+
+- Here Python supports both procedural and Object oriented programming languages.
+
+- procedural language is only focus on functions and their actions.where it is also called as "Top-Down Approach".
+         Ex:  def add(a,b): (defining function)
+                return a+b  (returning)
+              add(10,20)    (function calling)
+                 
+- Object oriented programming language is focus on objects and data structures. It is also called as "Bottom-Top Approach".
+        Ex: class pfs: 
+                def read(self):
+                    print("reading")
+                def listen(self):
+                    print("listening")
+            s1=pfs()
+            s1.listen()
+            s1.read()
+
+Why Python? we can use more no.of libraries, Built-in- functions and also it is easy to implement.
+
+Python Features: 
+- Easy to learn/read/write
+- Dynamically Typed(it takes data type automatically)
+- Interpreted (Executes line by line)
+
+What is high-level language? it is very close to the human language. so,  we call it is high-level language.
+
 Data Types :- List, Tuples, Sets, Dictionary, Strings, Int, Float, Bool.
 Input, Output
 Operators (Add,sub,mul,div,floor div)
@@ -28,13 +61,3 @@ Python applications :-
 6. data science and engineering
 7. Chatbots
 
-why python :-
-
-1. rich in libraries
-2. built in functions and methods
-3. oops and procedural language
-4. applications
-
-Python is a high level language
-
-python is very easy to learn because it is written close to english language
