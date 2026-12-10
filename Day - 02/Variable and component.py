@@ -4,17 +4,16 @@
 # ---> jupyter(python -n notepad)
 #   3.14.7 version 
 
-#Variable:-
-
-x= 10
+#Variable:- A name used to store data in memory.
+x= 10 #(x -> variable)
 print(x)
 
-# #rules 
+# #Rules 
 # alphablets (small, capital)
 # include numbers 
 # can use underscores 
-# number cant be used at the start of the variable name
-# can use underscore anywhere
+# number can't be used at the start of the variable name
+# can't use special characters, spaces and any keywords as variable.
 
 #single line comment :- 
 # is used to comment out a single line of code
