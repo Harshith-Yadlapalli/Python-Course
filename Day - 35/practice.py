@@ -16,11 +16,30 @@
 # # print(lis)
 # print(list_even_Numbers(10))
 
-def list_even(n,lis=[]): # by using default paramaters
-    for i in range(1,n+1):
-        if i%2==0:
-            lis.append(i)
-    return lis
-print(list_even(15))
+# def list_even(n,lis=[]): # by using default paramaters
+#     for i in range(1,n+1):
+#         if i%2==0:
+#             lis.append(i)
+#     return lis
+# print(list_even(15))
 
 
+# def fact(n):
+#     if n==1 or n==0:
+#         return 1
+#     return n*fact(n-1)
+# num=int(input())
+# factorial=fact(num)
+# print(factorial)
+
+# # Return addition of multiple of 3
+# def multiple(n):
+#     if n==0:
+#         return 0
+#     # if n%3==0 or n%6==0 or n%9==0:
+#     #     return n+multiple(n-1)
+#     if n%3==0:
+#         return n+multiple(n-1)  
+#     return multiple(n-1)
+# num=15
+# print(multiple(num))
