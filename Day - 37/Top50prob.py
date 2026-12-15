@@ -88,11 +88,12 @@
 # print(res)
 
 ## Find duplicate elements
-n=int(input())
-lis=list(map(int,input().split()))
-res=[]
-for i in range(n):
-    if lis[i] in lis[i+1:]:
-        if lis[i] not in res:
-            res.append(lis[i])
-print(res)
+# n=int(input())
+# lis=list(map(int,input().split()))
+# res=[]
+# for i in range(n):
+#     if lis[i] in lis[i+1:]:
+#         if lis[i] not in res:
+#             res.append(lis[i])
+# print(res)
+
