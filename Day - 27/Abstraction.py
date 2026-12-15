@@ -78,12 +78,3 @@ from abc import ABC, abstractmethod
 # i.Calls()
 # i.reels()
 
-
-
-def area (self):
-#         area = self.side*self.side
-#         return area
-#     def perimeter(self):
-#         p = 4*self.side
-#         return p
-# class rectangle(shape):
