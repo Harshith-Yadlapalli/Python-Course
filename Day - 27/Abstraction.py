@@ -36,44 +36,46 @@ from abc import ABC, abstractmethod
 # print(rectangle.perimeter())
 
 
-class features:
-    @abstractmethod
-    def messenger(self):
-        pass
-    @abstractmethod
-    def Calls(self):
-        pass
-    @abstractmethod
-    def search(self):
-        pass
+# class features:
+#     @abstractmethod
+#     def messenger(self):
+#         pass
+#     @abstractmethod
+#     def Calls(self):
+#         pass
+#     @abstractmethod
+#     def search(self):
+#         pass
 
-class whatsapp(features):
-    def messenger(self):
-        print("Whatsapp Messenger")
-    def Calls(self):
-        print("Whatsapp Calls")
-    def search(self):
-        print("Whatsapp Searches")
-    def status(self):
-        print("Status uploaded")
-class instagram(features):
-    def messenger(self):
-        print("Instagram Messenger")
-    def Calls(self):
-        print("Instagram Calls")
-    def search(self):
-        print("Instagram Searches")
-    def reels(self):
-        print("Reels")
+# class whatsapp(features):
+#     def messenger(self):
+#         print("Whatsapp Messenger")
+#     def Calls(self):
+#         print("Whatsapp Calls")
+#     def search(self):
+#         print("Whatsapp Searches")
+#     def status(self):
+#         print("Status uploaded")
+# class instagram(features):
+#     def messenger(self):
+#         print("Instagram Messenger")
+#     def Calls(self):
+#         print("Instagram Calls")
+#     def search(self):
+#         print("Instagram Searches")
+#     def reels(self):
+#         print("Reels")
     
-w=whatsapp()
-w.Calls()
-w.messenger()
-w.search()
-w.status()
-print()
-i=instagram()
-i.search()
-i.messenger()
-i.Calls()
-i.reels()
+# w=whatsapp()
+# w.Calls()
+# w.messenger()
+# w.search()
+# w.status()
+# print()
+# i=instagram()
+# i.search()
+# i.messenger()
+# i.Calls()
+# i.reels()
+
+
