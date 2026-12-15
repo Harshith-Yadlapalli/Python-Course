@@ -44,12 +44,17 @@
 # num=15
 # print(multiple(num))
 
-## Squares of list using recursion
-def addition_square(lis):
-    if len(lis)==1:
-        return [lis[0]*lis[0]]
-    return [lis[0]*lis[0]] +addition_square(lis[1:])
-num=[1,2,3,4,5,6,7,8,9]
-print(addition_square(num))
+# ## Squares of list using recursion
+# def addition_square(lis):
+#     if len(lis)==1:
+#         return [lis[0]*lis[0]]
+#     return [lis[0]*lis[0]] +addition_square(lis[1:])
+# num=[1,2,3,4,5,6,7,8,9]
+# print(addition_square(num))
 
-
+## To print the sum of values in 2 table like 2*1=2,2*2==4...2*10=20. add like 2+4+6+8..
+# withour any functins,operators...
+# for 2 table 
+print(55*2)
+# for 3 table
+print(55*3)
