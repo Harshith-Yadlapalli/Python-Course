@@ -126,21 +126,52 @@
 # print(ob.method3(10)) 
 # ob.instance_details()
 
-class emp:
-    def __init__(self,e_id,e_name,proj,sal):
-        self.id=e_id # Public
-        self.name=e_name # Public
-        self._proj=proj # protected
-        self.__sal=sal # private    
-    def emp_details(self):
-        print(self.id,self.name,self._proj,self.__sal)
-    def emp_salary(self):
-        print(self.__sal)
-Name=input("Enter Employee name:")
-id=int(input("Enter Id:"))
-project=input("Enter Project name:")
-salary=float(input("Enter your salary:"))
-emp1=emp(Name,id,project,salary)
-emp1.emp_details()
-emp1.emp_salary()
-emp1.name
+# class emp:
+#     def __init__(self,e_id,e_name,proj,sal):
+#         self.id=e_id # Public
+#         self.name=e_name # Public
+#         self._proj=proj # protected
+#         self.__sal=sal # private    
+#     def emp_details(self):
+#         print(self.id,self.name,self._proj,self.__sal)
+#     def emp_salary(self):
+#         print(self.__sal)
+# Name=input("Enter Employee name:")
+# id=int(input("Enter Id:"))
+# project=input("Enter Project name:")
+# salary=float(input("Enter your salary:"))
+# emp1=emp(Name,id,project,salary)
+# emp1.emp_details()
+# emp1.emp_salary()
+# emp1.name
+
+# ##  Tables of n
+# n=int(input())
+# for i in range(1,11):
+#     print(f" {n} * {i}  = {n*i}")
+
+## nums[10,5,6,-7,-5,2,-4,6] 
+# find the index of first negative num
+## count no of negative and non negative numvers
+## find the negative number from last
+nums=[10,5,6,-7,-5,2,-4,6]
+pos=0
+Neg=0
+for i in range(len(nums)):
+    if nums[i]<0:
+        print(i)
+        print()
+        break
+for i in range(len(nums)):
+    if nums[i]>0:
+        pos+=1
+    else:
+        Neg+=1
+print(pos)
+print(Neg)
+print()
+for i in range(len(nums)-1,-1,-1):
+    if nums[i]<0:
+        print(i)
+        print(nums[i])
+        break
