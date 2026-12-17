@@ -1,25 +1,29 @@
-# import re
+import re
 
-# #match()
+# #match() it checkṡ only the starting word.
 # text = "python code"
 # re.match("python",text)
 
-# #search()
+# #search() it checks entire text and give output.
 # text2 = "Yadagiri nayan harshith ruthvik"
-# re.serach("nayan",text2)
+# re.search("Harshith",text2)
 
-# # #sub()
+# # #sub() Replacing the word
 # s3 = "I love python"
 # re.sub('I','you',s3)
 
-# # #fullmatch()
+# text="Python Programming conducting in Room 1"
+# text2=re.sub("Python","java",text)
+# print(text2)
+
+# # #fullmatch() Checks whether it completely match or not.
 # s2 = "python"
 # re.fullmatch("python","python")
 
-# # #findall()
+# # #findall() finds the character    
 # text5 = "cat dog cat fish cat"
 # result = re.findall("cat", text5)
-
+# print(result)
 
 # """         Meta Characters          """
 
@@ -32,7 +36,7 @@
 # else: 
 #     print("invalid")
 
-
+# """         Ph Number            """
 # phone2 = input()
 # pattern2 = r"\d{10}"
 # if re.fullmatch(pattern2,phone2):
@@ -47,6 +51,19 @@
 # else: 
 #     print("invalid phone number")
 
+# phone3 = input()
+# pattern3 = r"\+91.[6-9]\d{9}"
+# if re.fullmatch(pattern3,phone3):
+#     print("valid phone number")
+# else: 
+#     print("invalid phone number")
+
+# phone3 = input()
+# pattern3 = r"[6-9]\d{9}"
+# if re.fullmatch(pattern3,phone3):
+#     print("valid phone number")
+# else: 
+#     print("invalid phone number")
 
 # #credit card validation :- 
 
@@ -81,13 +98,13 @@
 
 # # Password Validation
 
-import re
-num=input()
-p=r"[A-Z]{1}[a-z]+[0-9]+"
-if re.fullmatch(p,num):
-    print('Valid')
-else:
-    print('Invalid')
+# import re
+# num=input()
+# p=r"[A-Z]{1}[a-z]+[0-9]+"
+# if re.fullmatch(p,num):
+#     print('Valid')
+# else:
+#     print('Invalid')
 
 # # #URL Validation :-
 
@@ -102,3 +119,8 @@ else:
 # # Extract Prices
 # # price=input()
 # # p=r""
+
+# Removing extra spaces 
+sen="Python    is   in  room number 2"
+mod=re.sub(r"\s+"," ",sen)
+print(mod)
