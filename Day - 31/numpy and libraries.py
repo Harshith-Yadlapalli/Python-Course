@@ -56,12 +56,37 @@ import numpy as np
 
 # create a 3*3 matrix and calculate the sum of each row
 
-arr=np.array([[1,2,3],[4,5,6],[7,8,9]])
-arr2=[row.sum() for row in arr]
-print(arr2)
+# arr=np.array([[1,2,3],[4,5,6],[7,8,9]])
+# # arr2=[row.sum() for row in arr]
+# # print(arr2)
 
-# find max and min without using max() and min()
+# # find max and min without using max() and min()
+# max=arr[0][0]
+# min=arr[0][0]
+# for row in range(len(arr)):
+#     for col in range(len(arr[row])):
+#         if arr[row][col]>max:
+#             max=arr[row][col]
+#         else:
+#             min=arr[row][col]
+# print(min)
+# print(max)
 
 # replace all negative numbers with zero
 
+# arr=np.array([[1,2,-3],[4,-5,6],[-7,8,9]])
+# for row in range(len(arr)):
+#     for col in range(len(arr[row])):
+#         if arr[row][col]<0:
+#             arr[row][col]=0
+# print(arr)
+
 # find all marks greater than 50
+
+# arr=np.array([[99,49,35],[88,92,10]])
+# arr2=[]
+# for i in range(len(arr)):
+#     for j in range(len(arr[i])):
+#         if arr[i][j]>50:
+#             arr2.append(arr[i][j])
+# print(arr2)
