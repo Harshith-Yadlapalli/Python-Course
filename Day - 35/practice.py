@@ -150,28 +150,175 @@
 # for i in range(1,11):
 #     print(f" {n} * {i}  = {n*i}")
 
-## nums[10,5,6,-7,-5,2,-4,6] 
-# find the index of first negative num
-## count no of negative and non negative numvers
-## find the negative number from last
-nums=[10,5,6,-7,-5,2,-4,6]
-pos=0
-Neg=0
-for i in range(len(nums)):
-    if nums[i]<0:
-        print(i)
-        print()
-        break
-for i in range(len(nums)):
-    if nums[i]>0:
-        pos+=1
-    else:
-        Neg+=1
-print(pos)
-print(Neg)
-print()
-for i in range(len(nums)-1,-1,-1):
-    if nums[i]<0:
-        print(i)
-        print(nums[i])
-        break
+# ## nums[10,5,6,-7,-5,2,-4,6] 
+# # find the index of first negative num
+# ## count no of negative and non negative numvers
+# ## find the negative number from last
+
+# nums=[10,5,6,-7,-5,2,-4,6]
+# pos=0
+# Neg=0
+# for i in range(len(nums)):
+#     if nums[i]<0:
+#         print(i)
+#         print(nums[i])
+#         print()
+#         break
+# for i in range(len(nums)):
+#     if nums[i]>0:
+#         pos+=1
+#     else:
+#         Neg+=1
+# print(pos)
+# print(Neg)
+# print()
+# for i in range(len(nums)-1,-1,-1):
+#     if nums[i]<0:
+#         print(i-len(nums))
+#         print(nums[i])
+#         break
+
+# Extract all numbers from sentence
+# check whether a username contains only letters and numbers
+# find all words starting with Capitlal or not
+# find all emails from the text
+
+# 1	Reverse a string	High done
+# 2	Check palindrome	High done
+# 3	Find second-largest element	Very high done
+# 4	Move zeros to end	Very high
+# 5	Reverse an array	High
+# 6	Rotate an array	Very high
+# 7	Find duplicate elements	High
+# 8	Find missing number	High
+# 9	Character frequency	High
+# 10	Longest common prefix	Very high
+# 11	Binary search	Very high
+# 12	Equal alphabet sum of two halves
+
+# Reverse a String 
+# s=input()
+# print(s[::-1])
+
+# Check palindrome
+# n=input()
+# res=n[::-1]
+# if res==n:
+#     print("Palindrome")
+# else:
+#     print("not a palindrome")
+
+# Second largest element
+# n=int(input())
+# lis=map(int,input().split())
+# f=float("-inf")
+# s=float("-inf")
+# for i in lis:
+#     if i>f:
+#         s=f
+#         f=i
+#     elif i>s and i!=f:
+#         s=i
+# print(s)
+# print(f)
+
+# find largest element
+
+# n=int(input())
+# lis=list(map(int,input().split()))
+# f=lis[0]
+# for i in lis:
+#     if i>f:
+#         f=i
+# print(f)
+
+# moving all zeros to end
+# m=int(input())
+# lis=list(map(int,input().split()))
+# lst=[]
+# zero=0
+# for i in lis:
+#     if i!=0:
+#         lst.append(i)
+#     else:
+#         zero+=1
+# for i in range(zero):
+#     lst.append(0)
+# print(lst)
+
+# # Rotating an array
+# n=int(input())
+# lis=list(map(int,input().split()))
+# m=int(input())
+# l=lis[0]
+# lst=[]
+# for i in range(len(lis)-1,-1,-1):
+#     if i>l:
+#         lst.append(i)
+    
+# # find the duplicate elements
+# n=int(input())
+# m=map(int,input().split())
+# lis=[]
+# for i in m:
+#     if i not in lis:
+#         lis.append(i)
+#     else:
+#         print(i)
+
+# # find the missing number
+# n=int(input())
+# m=list(map(int,input().split()))
+# for i in range(min(m),max(m)+1):
+#     if i not in m:
+#         print(i)
+
+# Find Character frequency
+# def character():
+#     s=input()
+#     d={}
+#     for i in s:
+#         if i not in d:
+#             d[i]=1
+#         else:
+#             d[i]+=1
+#     return d
+# print(character())
+
+# # Longest common prefix
+
+# n=int(input())
+# s=input().split()
+# res=""
+# for i in range(len(s[0])):
+#     if s[0][i]==s[1][i]==s[2][i]:
+#         res+=s[0][i]
+#     else:
+#         break
+# print(res if res else -1) 
+
+#Linear search
+# n=int(input())
+# lis=list(map(int,input().split()))
+# tar=int(input())
+# for i in range(len(lis)):
+#     if tar==lis[i]:
+#         print(i)
+    
+
+#Binary Search
+# n=int(input())
+# s=list(map(int,input().split()))
+# tar=int(input())
+# low=0
+# high=len(s)-1
+# while low<=high:
+#     mid=(low+high)//2
+#     if s[mid]==tar:
+#         print(mid)
+#         break
+#     elif s[mid]<tar:
+#         low=mid+1
+#     else:
+#         high=mid-1
+    
