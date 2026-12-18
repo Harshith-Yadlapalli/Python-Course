@@ -13,12 +13,55 @@ import numpy as np
 # print(arr2.ndim)
 # print(arr2.shape)
 
-arr3=np.array([[1,2,3], # 3D array
-              [4,5,6],
-              [7,8,9]])
-print(arr3.size)
-print(arr3.ndim)
-print(arr3.shape)
-print(arr3.dtype)
+# arr3=np.array([[1,2,3], # 3D array
+#               [4,5,6],
+#               [7,8,9]])
+# print(arr3.size)
+# print(arr3.ndim)
+# print(arr3.shape)
+# print(arr3.dtype)
 
 
+# n=np.array([13,27,10,4])
+# print(n)
+# print(type(n))
+
+# arr = np.array([-1, 0, 1])
+# newarr = arr.astype(bool)
+# print(newarr)
+
+# arr = np.array([[1, 2, 3], [4, 5, 6]])
+# # newarr = arr.reshape(6)
+# # print(type(newarr))
+# # print(newarr)
+# # print(arr+5)
+# # print(arr.reshape(6))
+# print(arr.ndim)
+
+# arr = np.array(['a', 'b', 'c'])
+# for x in arr:
+#   print('Hello ' + x)
+
+# arr = np.array([1, 2, 3, 4, 5, 6, 7, 8])
+# for x in np.nditer(arr[::2]):
+#   print(x)
+
+# arr = np.array([1, 2, 3, 4, 5, 6])
+# newarr = np.array_split(arr, 3)
+# print(newarr)
+
+# arr = np.array([15, 38, 41, 46])
+# x = np.where(arr%2 == 1)
+# print(x)
+
+# create a 3*3 matrix and calculate the sum of each row
+
+arr=np.array([[1,2,3],[4,5,6],[7,8,9]])
+arr2=[row.sum() for row in arr]
+print(arr2)
+
+# find max and min without using max() and min()
+
+# replace all negative numbers with zero
+
+# find all marks greater than 50
