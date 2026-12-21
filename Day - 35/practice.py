@@ -287,15 +287,15 @@
 
 # # Longest common prefix
 
-# n=int(input())
-# s=input().split()
-# res=""
-# for i in range(len(s[0])):
-#     if s[0][i]==s[1][i]==s[2][i]:
-#         res+=s[0][i]
-#     else:
-#         break
-# print(res if res else -1) 
+n=int(input())
+s=input().split()
+res=""
+for i in range(len(s[0])):
+    if s[0][i]==s[1][i]==s[2][i]:
+        res+=s[0][i]
+    else:
+        break
+print(res if res else -1) 
 
 #Linear search
 # n=int(input())
